@@ -3,7 +3,7 @@
 
 ## 👤 [dlsnansk] 👤
 I'm the kind of person who can't walk away from a challenge without trying to solve it.
-It's important for me not just to "do it," but to understand how it works internally.
+It's important for me not just to "do it", but to understand how it works internally.
 If I'm using a tool but don't understand its design, I feel uneasy.
 I need to look under the hood.
 
@@ -14,9 +14,9 @@ I'm interested in systems.
 Not just code, but how everything is interconnected: how data flows from one place to another, how the user interacts with the program, how one error leads to another.
 I like to see the whole picture.
 
-I'm a perfectionist, but not in the sense that I need a perfect result the first time.
+I'm a perfectionist, but not in the sense that I need a perfect result on the first try.
 I can rewrite the same project several times because each time I see how it could be done better.
-This isn't obsession—it's a search for the right form.
+This isn't obsession - it's a search for the right form.
 
 I don't like to brag.
 If I've accomplished something, I'd rather remain silent than talk about it.
@@ -29,11 +29,10 @@ But I want to find a team where I'll be understood and where I can make a differ
 
 I don't know how long it will take me to reach my goal.
 But I know I won't stop.
-I've already gone through a change of major, through doubts, through fatigue.
-And I'm still here. That means something.
+I’ve been through a lot, and I’m still here. That means something.
 
-It's not about "I'm cool."
-It's about [who I am].
+It's not about "I'm cool".
+It's about [WHO_I_AM].
 Without embellishment.
 
 ## 📞 [CONTACTS] 📞
