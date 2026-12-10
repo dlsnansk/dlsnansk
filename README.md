@@ -1,4 +1,4 @@
-## === //\\\\// ===
+# <|>
 
 
 ## [dlsnansk]
@@ -40,4 +40,4 @@ Without embellishment.
 ### GMAIL: dlsnansk@gmail.com
 
 
-## === //\\\\// ===
+# <|>
